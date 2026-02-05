@@ -1,0 +1,111 @@
+{
+  "company": "Codelco",
+  "total_countries": 10,
+  "countries": [
+    {
+      "country": "Chile",
+      "entities": [
+        "Sociedad Contractual Minera Purén",
+        "Exploraciones Mineras Andinas S.A.",
+        "Compañía Contractual Minera Los Andes (CCMLA)",
+        "Sociedad de Procesamiento de Molibdeno Limitada (Molyb)",
+        "Complejo Portuario Mejillones S.A.",
+        "Codelco Tec SpA (in liquidation)",
+        "Isalud Isapre de Codelco Limitada",
+        "Centro de Especialidades Médicas San Lorenzo SpA",
+        "Centro de Especialidades Médicas Río Blanco SpA",
+        "Clínica Río Blanco SpA",
+        "Clínica San Lorenzo SpA",
+        "Inversiones Mineras Nueva Acrux SpA",
+        "Inversiones Mineras Becrux SpA",
+        "Sociedad de Inversiones Copperfield SpA",
+        "Inversiones Gacrux SpA",
+        "Salares de Chile SpA",
+        "Inmobiliaria Red de Salud Codelco SpA",
+        "Ecometales SpA",
+        "Minera Tarar SpA",
+        "Salar de Maricunga SpA",
+        "Nuevo Cobre S.A.",
+        "Innovaciones en Cobre S.A. (Icobre)",
+        "Central Elec. Luz Minera SpA",
+        "Kairos Mining S.A.",
+        "LPI SpA (Chile)",
+        "Planta Recuperadora de Metales SpA",
+        "Minera Salar Blanco S.A."
+      ]
+    },
+    {
+      "country": "USA",
+      "entities": [
+        "Codelco Group (USA) Inc.",
+        "Codelco USA Inc.",
+        "Codelco Metals Inc."
+      ]
+    },
+    {
+      "country": "China",
+      "entities": [
+        "Codelco Shanghai Company Limited"
+      ]
+    },
+    {
+      "country": "Singapore",
+      "entities": [
+        "Codelco Singapore Pte. Ltd."
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "entities": [
+        "Chile Copper Limited",
+        "Codelco Services Limited"
+      ]
+    },
+    {
+      "country": "Germany",
+      "entities": [
+        "Codelco Kupferhandel GmbH"
+      ]
+    },
+    {
+      "country": "Canada",
+      "entities": [
+        "Codelco Canada Limited Partnerships Act"
+      ]
+    },
+    {
+      "country": "Australia",
+      "entities": [
+        "Lithium Power Int. Pty Ltd"
+      ]
+    },
+    {
+      "country": "Brazil",
+      "entities": [
+        "Codelco do Brasil Mineração Limitada",
+        "Cobrex Prospecção Mineral S.A."
+      ]
+    },
+    {
+      "country": "Ecuador",
+      "entities": [
+        "Exploraciones Mineras Andinas Ecuador EMSAEC S.A."
+      ]
+    }
+  ],
+  "joint_ventures_and_associates": [
+    { "name": "Sociedad Contractual Minera El Abra (SCM El Abra)", "ownership": "49%", "country": "Chile" },
+    { "name": "Inca de Oro S.A.", "ownership": "30.66%", "country": "Chile" },
+    { "name": "Anglo American Sur S.A.", "ownership": "29.5%", "country": "Chile" },
+    { "name": "Compañía Minera Teck Quebrada Blanca S.A.", "ownership": "10%", "country": "Chile" },
+    { "name": "Minera Salar Blanco S.A.", "ownership": "51.43% (via Lithium Power)", "country": "Chile" }
+  ],
+  "notes": {
+    "primary_operations": "Chile - All mining divisions: Chuquicamata, Radomiro Tomic, Ministro Hales, Gabriela Mistral, Salvador, Andina, El Teniente",
+    "ownership": "100% owned by the Chilean State"
+  },
+  "sources": [
+    "Codelco Annual Report 2022 (m22_eng__1_.pdf)",
+    "Codelco Annual Report 2024 - CMF 6.5 Subsidiaries Chart"
+  ]
+}
